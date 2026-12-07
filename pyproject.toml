@@ -1,0 +1,24 @@
+[project]
+name = "langgraph-app"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Hamza", email = "yousafhamza343@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.5.2",
+    "langchain-groq>=1.2.1",
+    "langchain-tavily>=0.2.18",
+    "langgraph>=1.2.25",
+    "langsmith>=0.16.9",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+langgraph-app = "langgraph_app:main"
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
